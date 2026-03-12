@@ -1,6 +1,6 @@
 namespace Demo_AddSingleton_AddScoped_AddTransient;
 
-public class IMyTransientService
+internal interface IMyTransientService
 {
     
 }

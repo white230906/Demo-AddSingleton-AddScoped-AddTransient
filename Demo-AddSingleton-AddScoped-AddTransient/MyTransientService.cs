@@ -1,6 +1,11 @@
 namespace Demo_AddSingleton_AddScoped_AddTransient;
 
-public class MyTransientService
+internal class MyTransientService: IMyTransientService
 {
-    
+    private static int Id = 0;
+
+    public MyTransientService()
+    {
+        Console.WriteLine($"Transient: {Id++}");
+    }
 }
