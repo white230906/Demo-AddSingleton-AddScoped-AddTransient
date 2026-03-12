@@ -6,6 +6,6 @@ internal class MyTransientService: IMyTransientService
 
     public MyTransientService()
     {
-        Console.WriteLine($"Transient: {Id++}");
+        Console.WriteLine($"Transient: {++Id}");
     }
 }

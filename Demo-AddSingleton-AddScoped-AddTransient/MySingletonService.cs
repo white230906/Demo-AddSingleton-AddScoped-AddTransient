@@ -5,6 +5,6 @@ internal class MySingletonService: IMySingletonService
     private static int Id = 0;
     public MySingletonService()
     {
-        Console.WriteLine($"Singleton: {Id++}");
+        Console.WriteLine($"Singleton: {++Id}");
     }
 }

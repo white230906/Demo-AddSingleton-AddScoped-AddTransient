@@ -32,7 +32,7 @@ internal class Program
         obj = service.GetService<IMyTransientService>();
 
         Console.WriteLine();
-        Console.WriteLine("Create new scope");
+        Console.WriteLine("~~~~~~~~~~Create new scope~~~~~~~~~~~~~~");
         Console.WriteLine();
         
         var scope = service.CreateScope();
@@ -41,7 +41,7 @@ internal class Program
         obj = scope.ServiceProvider.GetService<IMySingletonService>();
         obj = scope.ServiceProvider.GetService<IMySingletonService>();
         obj = scope.ServiceProvider.GetService<IMySingletonService>();
-
+        
         Console.WriteLine("Get scoped service");
         obj = scope.ServiceProvider.GetService<IMyScopedService>();
         obj = scope.ServiceProvider.GetService<IMyScopedService>();
